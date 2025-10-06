@@ -1,0 +1,66 @@
+[
+  {
+    "firstname": "Francoise",
+    "password": "afrina123",
+    "address": "dhaka",
+    "phone": "01849009567",
+    "email": "afrina971@gmail.com",
+    "lastname": "Quitzon"
+  },
+  {
+    "firstname": "Tommy",
+    "password": "afrina123",
+    "address": "dhaka",
+    "phone": "01849009567",
+    "email": "afrina276@gmail.com",
+    "lastname": "Swaniawski"
+  },
+  {
+    "firstname": "Jetta",
+    "password": "afrina123",
+    "phone": "01849009567",
+    "email": "afrina341@gmail.com"
+  },
+  {
+    "firstname": "Isaiah",
+    "password": "afrina123",
+    "address": "dhaka",
+    "phone": "01849009567",
+    "email": "afrina164@gmail.com",
+    "lastname": "Parker"
+  },
+  {
+    "firstname": "Linwood",
+    "password": "afrina123",
+    "phone": "01849009567",
+    "email": "afrina341@gmail.com"
+  },
+  {
+    "firstname": "Terresa",
+    "password": "afrina123",
+    "address": "dhaka",
+    "phone": "01849009567",
+    "email": "afrina566@gmail.com",
+    "lastname": "Reichert"
+  },
+  {
+    "firstname": "Brooks",
+    "password": "afrina123",
+    "phone": "01849009567",
+    "email": "afrina782@gmail.com"
+  },
+  {
+    "firstname": "Rogelio",
+    "password": "afrina123",
+    "address": "dhaka",
+    "phone": "01849009567",
+    "email": "afrina151@gmail.com",
+    "lastname": "Towne"
+  },
+  {
+    "firstname": "Brigette",
+    "password": "afrina123",
+    "phone": "01849009567",
+    "email": "afrina457@gmail.com"
+  }
+]

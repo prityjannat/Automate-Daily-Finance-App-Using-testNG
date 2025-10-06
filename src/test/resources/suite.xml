@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<suites>
+    <test>
+        <classes>
+            <class name = "testRunner.SignUpRunner"></class>
+        </classes>
+    </test>
+<!--    <test>-->
+<!--        <classes>-->
+<!--            <class name = "testRunner.LoginRunner"></class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+</suites>
