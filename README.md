@@ -25,3 +25,7 @@ Multiple usernames and passwords are stored in the users.csv file.
 The test iterates through each record, automatically performing login attempts for each user and validating success.
 This approach demonstrates data-driven testing using external CSV sources.
 #### 🎥 Demo Video: https://drive.google.com/file/d/1_WaC_-b4CUsiHXSpt6L73OWYpUjfG9vl/view?usp=drive_link 
+
+### 🧾 Automation Reports
+<img width="1366" height="568" alt="testNG" src="https://github.com/user-attachments/assets/59f51101-add7-4e82-9031-a4288b1e4a91" />
+
